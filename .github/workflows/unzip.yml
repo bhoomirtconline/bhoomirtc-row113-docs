@@ -1,0 +1,31 @@
+name: Unzip docs
+on:
+  push:
+    paths:
+      - 'row113-docs-fixed.zip'
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract ZIP to repo root
+        run: |
+          unzip -l row113-docs-fixed.zip
+          unzip -o row113-docs-fixed.zip
+          rm row113-docs-fixed.zip
+      - name: Verify no Granite or Salt Pan
+        run: |
+          if grep -RInEi 'Granite|Salt Pan' . --exclude-dir=.git --exclude-dir=.github; then
+            echo 'FOUND Granite/Salt Pan above'
+          else
+            echo 'Verified: no Granite or Salt Pan found'
+          fi
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Extract corrected Row113 docs" || echo "No changes"
+          git push
