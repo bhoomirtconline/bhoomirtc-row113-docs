@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.page/schema.json",
-  "name": "Salt Pan Ledger Hut",
-  "description": "Karnataka RTC, Pahani, mutation, survey and Khata notes from the salt pans.",
+  "name": "Bhoomi RTC Online \u2014 Karnataka Land Records",
+  "description": "Karnataka RTC, Pahani, mutation, survey number and Khata guides from Bhoomi RTC Online \u2014 Karnataka Land Records.",
   "logo": {
     "light": "/assets/site-logo-dp.png",
     "dark": "/assets/site-logo-dp.png"
@@ -15,10 +15,10 @@
   },
   "sidebar": [
     {
-      "group": "Salt Pan Ledger Hut",
+      "group": "Bhoomi RTC Online \u2014 Karnataka Land Records",
       "pages": [
         {
-          "title": "Archive Home",
+          "title": "Home",
           "href": "/"
         },
         {
