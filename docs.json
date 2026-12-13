@@ -1,0 +1,61 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "Salt Pan Ledger Hut",
+  "description": "Karnataka RTC, Pahani, mutation, survey and Khata notes from the salt pans.",
+  "logo": {
+    "light": "/assets/site-logo-dp.png",
+    "dark": "/assets/site-logo-dp.png"
+  },
+  "favicon": "/assets/site-logo-dp.png",
+  "theme": {
+    "primary": "#144552",
+    "primaryLight": "#2e8b74",
+    "primaryDark": "#9fd8c9",
+    "backgroundLight": "#eef3ee"
+  },
+  "sidebar": [
+    {
+      "group": "Salt Pan Ledger Hut",
+      "pages": [
+        {
+          "title": "Archive Home",
+          "href": "/"
+        },
+        {
+          "title": "Check RTC",
+          "href": "/check-rtc"
+        },
+        {
+          "title": "Mutation",
+          "href": "/mutation-status"
+        },
+        {
+          "title": "i-RTC Copy",
+          "href": "/irtc-download"
+        },
+        {
+          "title": "Kharab",
+          "href": "/kharab-portion"
+        },
+        {
+          "title": "Survey Number",
+          "href": "/find-survey-number"
+        },
+        {
+          "title": "B-Khata",
+          "href": "/b-khata"
+        }
+      ]
+    }
+  ],
+  "content": {
+    "headerDepth": 2,
+    "zoomImages": true,
+    "showPageTitle": true,
+    "showPageImage": false,
+    "automaticallyInferNextPrevious": true
+  },
+  "seo": {
+    "noindex": false
+  }
+}
